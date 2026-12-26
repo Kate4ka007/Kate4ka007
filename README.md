@@ -84,9 +84,9 @@ SaaS and e-commerce products.
 
 | Project | Description |
 | --- | --- |
-| **Королевская вода** / royal-water | SSR e-commerce: catalog, search, cart, favorites, 3-step checkout with delivery scheduling, customer & business accounts, 10-section dashboard |
+| **Королевская вода** | SSR e-commerce: catalog, search, cart, favorites, 3-step checkout with delivery scheduling, customer & business accounts, 10-section dashboard |
 | **Битва городов** | International sports competition platform: athletes, results, team building, boosts, rankings, live streaming; Directus, feature-based architecture |
-| **Благодать** / blago | Hospitality — hotel booking workflows |
+| **Благодать** | Hospitality — hotel booking workflows |
 | **Колыбель Отечества** | Charity — application forms with analytics tracking |
 | **Паспорт болельщика** | PWA with cookie-based authentication and CMS-driven SEO |
 | **ПМЭФ** (SPIEF) | Earlier St. Petersburg International Economic Forum website |
