@@ -1,68 +1,104 @@
-## Hi there 👋
-I'm a frontend developer
-<br>
+<!-- Profile README: Kate4ka007 -->
 
-### :hammer_and_wrench: Languages and Tools :
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12,15,20,24&section=header&text=Katsiaryna%20Shlemena&fontSize=42&fontAlignY=40&desc=Frontend%20Developer%20%E2%80%A2%20Vue%20%2F%20Nuxt%20%E2%80%A2%20TypeScript&descSize=16&descAlignY=65&animation=fadeIn"
+    alt="Katsiaryna Shlemena — Frontend Developer"
+    width="100%"
+  />
 
-<div id="badges">
-  <img src="https://img.shields.io/badge/-TypeScript-blue" alt="typescript Badge"/>
-  <img src="https://img.shields.io/badge/-Angular-red" alt="angular Badge"/>
-  <img src="https://img.shields.io/badge/-JavaScript-yellow" alt="javascript Badge"/>
-  <img src="https://img.shields.io/badge/-HTML-orange" alt="html Badge"/>
-  <img src="https://img.shields.io/badge/-CSS-blue" alt="css Badge"/>
-  <img src="https://img.shields.io/badge/-SCSS-ff69b4" alt="scss Badge"/>
-  <img src="https://img.shields.io/badge/-REST%20API-brightgreen" alt="rest_api Badge"/>
-  <img src="https://img.shields.io/badge/-Webpack-blue" alt="webpack Badge"/>
-  <img src="https://img.shields.io/badge/-GIT-orange" alt="git Badge"/>
-  <img src="https://img.shields.io/badge/-Node-green" alt="node Badge"/>
-  <img src="https://img.shields.io/badge/-Nest.js-red" alt="nest Badge"/>
-  <img src="https://img.shields.io/badge/-Rxjs-ff69b4" alt="rxjs Badge"/>
-  <img src="https://img.shields.io/badge/-NgRx-blueviolet" alt="ngrx Badge"/>
-  <img src="https://img.shields.io/badge/-OOP-yellow" alt="oop Badge"/>
-  <img src="https://img.shields.io/badge/-SQL-red" alt="sql Badge"/>
-  <img src="https://img.shields.io/badge/-GraphQL-green" alt="qraphQl Badge"/>
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&width=640&height=70&lines=Building+polished+client+websites;Vue+3+%2F+Nuxt+%C2%B7+TypeScript+%C2%B7+SCSS;Learning+backend%2C+ML+%26+Blender+3D"
+      alt="Typing headline"
+    />
+  </a>
 </div>
-<br>
 
+## About
 
-<!-- ### My CV:
-https://kate4ka007.github.io/cv/ -->
-### My contacts:
-<a href="https://www.linkedin.com/in/katsiaryna-shlemena/"><img src="https://img.shields.io/badge/-Linkedin-blue" alt="css Badge"/></a>
-<a href="https://telegram.me/kate4ka007"><img src="https://img.shields.io/badge/-Telegram-blue" alt="css Badge"/></a>
+Hi — I'm **Katsiaryna**, a frontend developer focused on **Vue 3 / Nuxt** and **TypeScript**. I build commercial client websites with a clean SCSS workflow and ESLint / stylelint tooling.
 
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=kate4ka007&theme=dark&background=000000)](https://git.io/streak-stats)
+I also explore backend with **NestJS**, experiment with **Python / ML** on [Hugging Face](https://huggingface.co/kate4ka0007), and learn **Blender** for 3D.
 
+---
 
+## Tech stack
 
-<!-- [![Anurag's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=kate4ka007&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only) -->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=vue,nuxt,ts,js,html,css,sass,nodejs,nestjs,vite,git,python,blender,angular"
+      alt="Vue, Nuxt, TypeScript, JavaScript, HTML, CSS, Sass, Node.js, NestJS, Vite, Git, Python, Blender, Angular"
+    />
+  </a>
+</p>
 
-<!-- ### My projects:
-- Rroject managment - team project on Angular - https://pomakom-rsteam.github.io/project-management-app-team2/
-- Youtube - personal project on Angular using Youtube Data API, Rxjs, NgRx - https://kate4ka007.github.io/YouTube/
-- RS-lang - team project on Angular - https://github.com/Kate4ka007/RS-Lang
-- Online-store - personal project on Typescript - https://kate4ka007.github.io/Online-store/
-- Async-race - personal project on Typescript - https://github.com/Kate4ka007/async-race/pull/1 (to view you need to clone the repository with async-race-api - https://github.com/mikhama/async-race-api)
+<p align="center">
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+  <img src="https://img.shields.io/badge/stylelint-000000?style=flat-square&logo=stylelint&logoColor=white" alt="stylelint" />
+  <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vuedotjs&logoColor=black" alt="Pinia" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
 
-### My first projects:
-- Shelter - personal project on pure Javascript, HTML, SCSS - https://kate4ka007.github.io/shelter/pages/main/
-- Virtual-keyboard - personal project on pure Javascript, HTML, SCSS - https://kate4ka007.github.io/virtual-keyboard/virtual-keyboard/
-- Portfolio - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/RSS-portfolio/
-- Memory-game - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/memory-game/
-- Image-galery - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/image-gallery/js30-2.2.-image-galery/ -->
+---
 
-<!--
-**Kate4ka007/Kate4ka007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured projects
 
-Here are some ideas to get you started:
+| Project | Stack | Links |
+| --- | --- | --- |
+| **Work Time** — personal time tracker (projects → tasks, timer / manual entry, reports, PWA, Google OAuth) | Nuxt · Vue 3 · TypeScript · Pinia | [Live](https://work-time-blue.vercel.app) · [Repo](https://github.com/Kate4ka007/work-time) |
+| **Receipt Tracker** (`e-check`) — scan receipts, review line items, track spending | Nuxt · Vue 3 · NestJS · Prisma · PostgreSQL | [Live](https://web-theta-five-bij9efqnf0.vercel.app) · [Repo](https://github.com/Kate4ka007/e-check) |
+| **YouTube** — client for the YouTube Data API | Angular · TypeScript · RxJS · NgRx · SCSS | [Demo](https://kate4ka007.github.io/YouTube/) · [Repo](https://github.com/Kate4ka007/YouTube) |
+| **Online Store** — TypeScript storefront | TypeScript | [Demo](https://kate4ka007.github.io/Online-store/) · [Repo](https://github.com/Kate4ka007/Online-store) |
+| **Shelter** — responsive landing (JS / HTML / SCSS) | JavaScript · HTML · SCSS | [Demo](https://kate4ka007.github.io/shelter/pages/main/) · [Repo](https://github.com/Kate4ka007/shelter) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## GitHub stats
+
+<div align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=Kate4ka007&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"
+    alt="GitHub stats for Kate4ka007"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Kate4ka007&layout=compact&theme=transparent&hide_border=true&langs_count=8"
+    alt="Top languages for Kate4ka007"
+  />
+  <br />
+  <img
+    src="https://streak-stats.demolab.com/?user=Kate4ka007&theme=transparent&hide_border=true"
+    alt="GitHub streak for Kate4ka007"
+  />
+</div>
+
+---
+
+## Contacts
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/katsiaryna-shlemena/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://telegram.me/kate4ka007">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://github.com/Kate4ka007">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://huggingface.co/kate4ka0007">
+    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  </a>
+</p>
+
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=12,15,20,24&section=footer"
+    alt=""
+    width="100%"
+  />
+</div>
