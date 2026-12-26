@@ -38,7 +38,7 @@ https://kate4ka007.github.io/cv/
 
 [![Anurag's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=kate4ka007&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
 
-### My projects:
+<!-- ### My projects:
 - Rroject managment - team project on Angular - https://pomakom-rsteam.github.io/project-management-app-team2/
 - Youtube - personal project on Angular using Youtube Data API, Rxjs, NgRx - https://kate4ka007.github.io/YouTube/
 - RS-lang - team project on Angular - https://github.com/Kate4ka007/RS-Lang
@@ -50,7 +50,7 @@ https://kate4ka007.github.io/cv/
 - Virtual-keyboard - personal project on pure Javascript, HTML, SCSS - https://kate4ka007.github.io/virtual-keyboard/virtual-keyboard/
 - Portfolio - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/RSS-portfolio/
 - Memory-game - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/memory-game/
-- Image-galery - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/image-gallery/js30-2.2.-image-galery/
+- Image-galery - personal project on pure Javascript, HTML, CSS - https://kate4ka007.github.io/image-gallery/js30-2.2.-image-galery/ -->
 
 <!--
 **Kate4ka007/Kate4ka007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
