@@ -9,7 +9,7 @@
 
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=42B883&center=true&vCenter=true&width=680&height=45&lines=Vue+3+%2F+Nuxt+3+%C2%B7+React+%2F+Next.js+%C2%B7+TypeScript;SaaS+%26+e-commerce+for+international+markets;AI-assisted+development+with+Cursor+%26+MCP"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=42B883&center=true&vCenter=true&width=680&height=45&lines=Vue+3+%2F+Nuxt+3+%C2%B7+React+%2F+Next.js+%C2%B7+TypeScript;SaaS+%26+e-commerce+for+international+markets;AI-assisted+development+with+Cursor%2C+Claude+%26+MCP"
       alt="Typing headline"
     />
   </a>
@@ -40,6 +40,7 @@ Frontend Engineer with **4+ years** building and evolving production **SaaS** an
   <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook" />
   <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
   <img src="https://img.shields.io/badge/Cursor%20%2F%20MCP-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor / MCP" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 ---
@@ -89,7 +90,7 @@ SaaS and e-commerce products.
 | **Благодать** | Hospitality — hotel booking workflows |
 | **Колыбель Отечества** | Charity — application forms with analytics tracking |
 | **Паспорт болельщика** | PWA with cookie-based authentication and CMS-driven SEO |
-| **ПМЭФ** (SPIEF) | Earlier St. Petersburg International Economic Forum website |
+| **ПМЭФ** | Earlier St. Petersburg International Economic Forum website |
 
 ---
 
@@ -105,7 +106,7 @@ Stack: Nuxt · Vue 3 · NestJS · Prisma · PostgreSQL
 
 - **Volunteer mentor** — Rolling Scopes School (Frontend / JavaScript)
 - **English** — EFSET B2 Upper Intermediate ([cert](https://cert.efset.org/SvDYJm))
-- **AI-assisted development** — Cursor, AI coding agents, MCP, agentic workflows
+- **AI-assisted development** — Cursor, Claude, AI coding agents, MCP, agentic workflows
 
 ---
 
