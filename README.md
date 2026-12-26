@@ -25,8 +25,8 @@ I'm a frontend developer
 <br>
 
 
-### My CV:
-https://kate4ka007.github.io/cv/
+<!-- ### My CV:
+https://kate4ka007.github.io/cv/ -->
 
 <a href="https://www.linkedin.com/in/katsiaryna-shlemena-142a60233/"><img src="https://img.shields.io/badge/-Linkedin-blue" alt="css Badge"/></a>
 <a href="https://telegram.me/kate4ka007"><img src="https://img.shields.io/badge/-Telegram-blue" alt="css Badge"/></a>
